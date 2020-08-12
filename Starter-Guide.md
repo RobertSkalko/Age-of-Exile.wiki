@@ -36,9 +36,11 @@ You choose which gear you want to craft:
 Ores for crafting weapons or plate armor:
 
 ![](https://i.ibb.co/xF2mztH/ore.png)
+
 Cloth for crafting cloth armor (mage build):
 
 ![](https://i.ibb.co/6Fjm2bf/cloth.png)
+
 Leather for crafting leather armor (ranger build):
 
 ![](https://i.ibb.co/JtBC0H6/leather.png)
