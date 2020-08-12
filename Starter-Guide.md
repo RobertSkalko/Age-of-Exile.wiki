@@ -1,4 +1,4 @@
-Welcome to Age of Exile! 
+# Welcome to Age of Exile! 
 
 This guide should explain most important newbie questions you might have.
 
@@ -27,3 +27,15 @@ You WILL use these materials to repair your gear and craft new ones.
 After a while you'll get good gear that you want to save. To repair it, craft the Repair Station.
 Fill it with Essences you get from salvaging to fuel it.
 
+# Crafting:
+
+You have some essences from salvaging and gathered the materials, what now?
+
+You choose which gear you want to craft:
+
+Ores for crafting weapons or plate armor:
+![](https://i.ibb.co/xF2mztH/ore.png)
+Cloth for crafting cloth armor (mage build):
+![](https://i.ibb.co/6Fjm2bf/cloth.png)
+Leather for crafting leather armor (ranger build):
+![](https://i.ibb.co/JtBC0H6/leather.png)
