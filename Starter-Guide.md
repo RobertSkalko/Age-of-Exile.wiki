@@ -48,3 +48,26 @@ Leather for crafting leather armor (ranger build):
 Here's how you craft a wand:
 
 ![](https://i.ibb.co/SsgtQzc/wand.png)
+
+For the remaining recipes I suggest using ![](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items).
+
+Age of Exile's mod id is "mmorpg", so just search @mmorpg in REI and you'll get all the recipes. (Yes I know the id doesn't make any sense)
+
+# Spell Casting:
+
+1) Get a Skill gem. They drop from mobs like other loot.
+
+2) Put the skill gem into your spell container by pressing [H] to bring up your main hub. ([H]ub to remember), then go to spells.
+
+![](https://i.ibb.co/3RyrMZn/spell.png)
+
+Just drag it in there.
+
+3) Exit the guis. Press [R] to select your spell. While[R] is pressed, you can swap your hotbar like normal, but you're now selecting your spells!
+
+![](https://i.ibb.co/jrcyHVQ/hotbar.png)
+
+4) Cast it by using the appropriate weapon (must have age of exile stats). And done!
+
+![](https://i.ibb.co/DWb7bpp/spellcast.png)
+
