@@ -49,7 +49,7 @@ Here's how you craft a wand:
 
 ![](https://i.ibb.co/SsgtQzc/wand.png)
 
-For the remaining recipes I suggest using ![](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items).
+For the remaining recipes I suggest using ![REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items).
 
 Age of Exile's mod id is "mmorpg", so just search @mmorpg in REI and you'll get all the recipes. (Yes I know the id doesn't make any sense)
 
