@@ -1,3 +1,5 @@
+WARNING, THIS GUIDE IS FOR UPCOMING VERSION. SO SOME PARTS ARE INNACURATE
+
 # Welcome to Age of Exile! 
 
 This guide should explain most important newbie questions you might have.
