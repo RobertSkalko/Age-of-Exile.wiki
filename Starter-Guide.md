@@ -57,13 +57,9 @@ Age of Exile's mod id is "mmorpg", so just search @mmorpg in REI and you'll get 
 
 # Spell Casting:
 
-1) Get a Skill gem. They drop from mobs like other loot.
+1) Open main menu [H], select Skill Trees menu.
 
-2) Put the skill gem into your spell container by pressing [H] to bring up your main hub. ([H]ub to remember), then go to spells.
-
-![](https://i.ibb.co/3RyrMZn/spell.png)
-
-Just drag it in there.
+2) Allocate points into any spell you want.
 
 3) Exit the guis. Press [R] to select your spell. While[R] is pressed, you can swap your hotbar like normal, but you're now selecting your spells!
 
