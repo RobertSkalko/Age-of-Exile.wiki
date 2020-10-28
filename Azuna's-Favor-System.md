@@ -17,3 +17,14 @@ Purpose of the system:
 1. Encourage exploration
 2. Reduce and limit usefulness of mob farms
 3. Give servers a healthier economy by not allowing infinite mob farm usage
+
+More in depth:
+
+All gear that drops will be unsalvagable if you don't have any favor. 
+That means you can't profit off farming mobs at 0 favor. 
+You won't get gems, runes etc either. 
+At 0 favor, all you get are things newbies absolutely require to play the game, average gear drops.
+
+Favor gained is lowered when opening chests in area too low or too high level of you, to not reward lvl 50s farming lvl 1 areas for chests.
+
+The idea is to limit mob farming based on the one thing that can't be automated, which is opening new loot chests.
