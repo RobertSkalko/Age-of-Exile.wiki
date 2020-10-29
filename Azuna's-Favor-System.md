@@ -28,3 +28,6 @@ At 0 favor, all you get are things newbies absolutely require to play the game, 
 Favor gained is lowered when opening chests in area too low or too high level of you, to not reward lvl 50s farming lvl 1 areas for chests.
 
 The idea is to limit mob farming based on the one thing that can't be automated, which is opening new loot chests.
+
+Warning: disable this system on servers if you can't provide all players a way to adventure in un-explored areas! 
+For singleplayer it should be perfectly fine though.
