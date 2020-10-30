@@ -17,6 +17,7 @@ Purpose of the system:
 1. Encourage exploration
 2. Reduce and limit usefulness of mob farms
 3. Give servers a healthier economy by not allowing infinite mob farm usage
+4. Remove infinite resource gain from players that have infinite gear materials to craft and salvage infinite gears. 
 
 More in depth:
 
