@@ -1,12 +1,9 @@
 ## Salvage Station
-This one is essential if you ever plan on crafting your own Age of Exile gear. It is the tool to generate **magic essence** and rare **magic essence** and sometimes it genererates some leftovers like iron nuggets or ingots. For the station to work you simply put gear you don't need anymore into it and wait a few seconds until it's done. (Small tip: try to combine a Salvage Station with hoppers and chests!)
+This one is essential if you ever plan on crafting your own Age of Exile gear. It is the tool to generate **Salvaged Dusts**. For the station to work you simply put gear you don't need anymore into it and wait a few seconds until it's done. (Small tip: try to combine a Salvage Station with hoppers and chests!)
 
 ![](https://media.discordapp.net/attachments/710415802121191495/764066999981965322/unknown.png)
 
-**Factors that increase salvage gains:**
-* number of sockets
-* item level
-* number of affixes
+Tier of dust depends on level of the item.
 
 **Only gear with AoE stats can be salvaged. Per default you can not salvage crafted vanilla gear!**
 
@@ -24,4 +21,4 @@ Along your journey you will find different items - currency items to be precicse
 
 ![](https://media.discordapp.net/attachments/710415802121191495/764122174251335690/unknown.png)
 
-If you want to prevent your items from beeing destroyed you should treat them good. Repair them every now and then! Put the item you want to repair into the bottom slot and use fuel in the top one. There are different fuels you can use - each comes with different fuel efficience. Examples are redstone dust, iron ingots or magic essence. To see all usable fuels hover the help icon in the top right corner of the station interface.
+If you want to prevent your items from beeing destroyed you should treat them good. Repair them every now and then! Put the item you want to repair into the bottom slot and use fuel in the top one. There are different fuels you can use - each comes with different fuel efficience. Examples are redstone dust, iron ingots. To see all usable fuels hover the help icon in the top right corner of the station interface.
