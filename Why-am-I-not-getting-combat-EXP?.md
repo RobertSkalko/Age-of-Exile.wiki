@@ -13,6 +13,7 @@ If Balance of Exile is installed:
 Notes:
 * Fire aspect counts as enviromental damage, so yes if you let a mob burn till death you won't get loot, shocking I know.
 * Pets don't count, sorry about your wolf armies!
+* Some mods could have classified their hostile mobs as peaceful, so it's possible a hostile mob from another mod could not drop loot.
 
 Easy way to make sure you're grinding efficiently is to:
 * Fight mobs near your level
