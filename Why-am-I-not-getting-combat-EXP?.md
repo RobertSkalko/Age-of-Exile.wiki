@@ -17,5 +17,5 @@ Notes:
 Easy way to make sure you're grinding efficiently is to:
 * Fight mobs near your level
 * Avoid using mob grinders
-* Explore structures and open chests with loot
+* Explore structures and open chests with loot, you gain Azuna Favor this way
 * Fight mobs with your own attacks and spells
