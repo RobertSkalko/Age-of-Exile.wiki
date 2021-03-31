@@ -57,11 +57,13 @@ Age of Exile's mod id is "mmorpg", so just search @mmorpg in REI and you'll get 
 
 # Spell Casting:
 
-1) Open main menu [H], select Skill Trees menu.
+1) Open main menu [H], select Spells menu.
 
-2) Allocate points into any spell you want.
+2) Put a skill gem in there
 
-3) Exit the guis. Press [R] to select your spell. While[R] is pressed, you can swap your hotbar like normal, but you're now selecting your spells!
+3) Use keybinds to cast spells! Press shift for 2nd hotbar.
+
+Note: all spells require the use of weapons with Age of Exile stats on them, some need wands, others bows and swords. Use common sense! 
 
 ![](https://i.ibb.co/jrcyHVQ/hotbar.png)
 
