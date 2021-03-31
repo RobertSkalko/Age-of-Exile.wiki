@@ -63,11 +63,5 @@ Age of Exile's mod id is "mmorpg", so just search @mmorpg in REI and you'll get 
 
 3) Use keybinds to cast spells! Press shift for 2nd hotbar.
 
-Note: all spells require the use of weapons with Age of Exile stats on them, some need wands, others bows and swords. Use common sense! 
-
-![](https://i.ibb.co/jrcyHVQ/hotbar.png)
-
 4) Cast it by using the appropriate weapon (must have age of exile stats). And done!
-
-![](https://i.ibb.co/DWb7bpp/spellcast.png)
 
