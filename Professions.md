@@ -1,3 +1,5 @@
+THIS FEATURE IS ONLY IN MOD VERSION 1.8.0 AND UP
+
 Professions are an insanely important part of player progression. Leveling them not only allows you to craft useful items, they also provide passive stat benefits and increased combat experience gain. 
 
 They are separated into Gathering and Crafting types:  
