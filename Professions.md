@@ -1,4 +1,4 @@
-Professions are insanely important part of progression. Leveling them not only allows you to craft useful items, they also provide passive stat benefits and increased combat experience gain. 
+Professions are an insanely important part of player progression. Leveling them not only allows you to craft useful items, they also provide passive stat benefits and increased combat experience gain. 
 
 They are separated into Gathering and Crafting types:  
 
