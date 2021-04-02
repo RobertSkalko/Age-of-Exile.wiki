@@ -3,6 +3,7 @@
 Use curseforge launcher or GDlauncher.
 
 Do you want to play RIGHT NOW? > Search modpacks, type "craft to exile" or "adventure pack" (current popular packs), install that and play. DONE!
+
 Do you want to make your own modpack? > Create modpack, search for "age of exile", install. 
 
 Now also install "Roughly enough items" if you're making your own modpack, because you'll need it to see recipes.
