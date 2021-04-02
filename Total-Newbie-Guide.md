@@ -16,10 +16,12 @@ The mod has many features like: talents, spells, professions, potions, foods, we
 ## Who is the mod not for?
 
 This mod is not very compatible with gear from other mods by default. This is by design, to make sure some semblances of balance exists in modded minecraft. I made sure gear with my mod's stats is what you'll want.
+Basically, vanilla minecraft has no leveling (no the enchanting xp doesn't count), but this mod has gear that INCREASES in strength the higher level it is. That of course means, eventually it becomes better than other modded gear.
 Some players hate that, so I made a config option that gives stats to gear from other mods too! 
 That option has flaws and doesn't work for every item though. Things like guns and other weird weapons probably won't work.
 So if you absolutely hate not being able to use some boomerang thingie from some mod, then this mod might not be for you.
 In short, this mod CHANGES how minecraft is played, it doesn't just add gear and weapons, it makes sure those gear and weapons are best.
+You could say this mod is essentially a modpack maker, you center your modpack around it. You can't just add it to a kitchen sink pack.
 
 ## How to play the mod?
 
