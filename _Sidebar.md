@@ -1,6 +1,6 @@
 [[Home]]
 
-**1. Setup**
+### 1. Setup
  * [[Installation|Mod-Installation]]
 
 **2. Beginner Reads**
