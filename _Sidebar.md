@@ -5,12 +5,10 @@
 ### 2. Beginner Reads
   * [[What's the mod about?|What's-the-mod-about]]
   * [[Starter Guide|Starter-Guide]]
+  * [[Leveling Guide|Leveling-Guide]]
 ### 3. Mod Mechanics
   * [[Professions|Professions]]
   * [[Gear-Stations|Gear-Stations]]
   * [[Azuna's Favor System|Azuna's-Favor-System]]
   * [[Talent Tree|Talent-Tree]]
   * [[In-game Wiki|In-game-Wiki]]
-
-
-
