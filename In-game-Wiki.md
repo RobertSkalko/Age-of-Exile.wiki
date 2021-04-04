@@ -1,0 +1,13 @@
+![](https://i.ibb.co/JK5nbTH/ingame-wiki.png)
+
+The in-game wiki is a very useful tool that all players should familiarize themselves with!
+
+Access through Main Hub (H)-key, then click Wiki.
+
+The wiki feature currently has these sections:
+* **Unique Gear**, you can browse all uniques that exist, check where they drop etc
+* **Dimensions**, allows you to see what level mobs are in which dimensions
+* **Runewords**, you can know which runes create which runewords and what stats they provide
+
+The true reason this feature is very useful, is because modpacks tend to change things!
+That's why by using this feature you can be 100% sure the information is up to date in whatever modpack you're playing, just like mods like REI.
