@@ -6,7 +6,7 @@ The only way to earn talent points is by leveling up.
 
 To access the talent tree, go to Main Hub (H)-key, then click talents.
 
-The tree consists of many nodes, but they are all separate into:
+The tree consists of many nodes, but they are all separated into:
 * Minor nodes (small stat buffs)
 * Major nodes (big stat buffs)
 * Gamechangers (these nodes change your play style! It doesn't mean they are a power up. For example a gamechanger node could cut your mana in half but double all your sources of lifesteal. If you were already struggling with mana and have no lifesteal, then clearly this node is bad for your character! On the other hand if you had more than enough mana, and a ton of lifesteal, hehe :))
