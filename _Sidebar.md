@@ -5,3 +5,9 @@
 ### 2. Beginner Reads
   * [[What's the mod about?|What's-the-mod-about]]
   * [[Starter Guide|Starter-Guide]]
+### 3. Mod Mechanics
+  * [[Professions|Professions]]
+  * [[Gear-Stations|Gear-Stations]]
+  * [[Azuna's Favor System|Azuna's-Favor-System]]
+
+
