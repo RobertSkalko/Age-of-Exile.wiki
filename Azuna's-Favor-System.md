@@ -32,3 +32,5 @@ The idea is to limit mob farming based on the one thing that can't be automated,
 
 Warning: disable this system on servers if you can't provide all players a way to adventure in un-explored areas! 
 For singleplayer it should be perfectly fine though.
+
+Server owner tip: if you have a problem of players not being able to find unlooted areas, I suggest deleting the "hell" dimensions of World of Exile mod every week or month. 
