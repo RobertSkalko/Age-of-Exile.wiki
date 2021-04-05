@@ -10,6 +10,8 @@ Wiki should be updated to follow the latest build of the mod.
 
 It would be nice if each page had a "this feature exists since x version of the mod", at least for the more recent features like professions. 
 
+Also, use these tables at top of page to make sure people know if the wiki is outdated or not. 
+
 | ![](https://i.ibb.co/RTJVTC1/json1600.png) | This feature is a datapack. |
 | ------------- | ------------- |
 
