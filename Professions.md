@@ -1,5 +1,6 @@
-| ![](https://i.ibb.co/fM8JXF0/book.png) | Wiki updated for Mod Version. | 1.8.0 |
-| ------------- | ------------- | ------------- |
+| ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
+| - | - |
+| ![](https://i.ibb.co/RTJVTC1/json1600.png) | This feature is a datapack. |
 
 
 Professions are an insanely important part of player progression. Leveling them not only allows you to craft useful items, they also provide passive stat benefits and increased combat experience gain. 
