@@ -1,3 +1,6 @@
+| ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
+| - | - |
+
 ![](https://i.ibb.co/RNWVMjj/talents.png)
 
 The talent tree is a way to customize your character.
