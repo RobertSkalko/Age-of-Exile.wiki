@@ -9,3 +9,11 @@ An example is the profession page, I say how alchemy produces mana and hp potion
 Wiki should be updated to follow the latest build of the mod.
 
 It would be nice if each page had a "this feature exists since x version of the mod", at least for the more recent features like professions. 
+
+| ![](https://i.ibb.co/RTJVTC1/json1600.png) | This feature is a datapack. |
+| ------------- | ------------- |
+
+| ![](https://i.ibb.co/fM8JXF0/book.png) | Wiki updated for Mod Version. | 1.8.0 |
+| ------------- | ------------- | ------------- |
+
+
