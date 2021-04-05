@@ -12,7 +12,7 @@ They are separated into Gathering and Crafting types:
 | Icon | Profession  | Leveling | Rewards  | 
 | ------------- | ------------- | ------------- | ------------- |
 | ![](https://i.ibb.co/8xFx6yy/salvaging.png) | Salvaging | Salvaging gear in the salvage station  | Purified Essence, it is the material that most other professions and recipes use.  |
-| ![](https://i.ibb.co/6HMmdbf/mining.png) | Mining | Mining vanilla ores or smelting them.  | Mystical stones that can be used for Blacksmithing and Inscribing  |
+| ![](https://i.ibb.co/6HMmdbf/mining.png) | [Mining](https://github.com/RobertSkalko/Age-of-Exile/wiki/Mining) | Mining vanilla ores or smelting them.  | Mystical stones that can be used for Blacksmithing and Inscribing  |
 | ![](https://i.ibb.co/2h7SRfh/farming.png) | Farming  | Farming Age of Exile plants  | Produce that is used in: Alchemy, Cooking  |
 | ![](https://i.ibb.co/z57gYSD/fishing.png) | [Fishing](https://github.com/RobertSkalko/Age-of-Exile/wiki/Fishing)  | Vanilla fishing  | Raw fish can be cooked via Cooking skill, sometimes Ink drops (not vanilla kind), that is used in Inscribing mostly.  |
 | ![](https://i.ibb.co/9cwbN7z/exploration.png) | Exploration  | Opening new chests that are generated in the world, or doing advancements  | Extra loot in chests  |
