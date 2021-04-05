@@ -14,3 +14,4 @@
   * [[In-game Wiki|In-game-Wiki]]
 ### 4. Useful Items
   * [[Backpacks and Upgrades|Backpacks-and-Upgrades]]
+  * [[Teleport Scrolls|Teleport-Scrolls]]
