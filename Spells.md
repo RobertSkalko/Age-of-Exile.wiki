@@ -6,7 +6,7 @@
 Spells come from Skill gems, a random drop from mobs.
 
 ### Usage:
-You socket skill gems into the spell men accessed with Main Hub (H) -> spells.
+You socket skill gems into the spell menu accessed with Main Hub (H) -> spells.
 
 You have 4 hotbars slots and 2 hotbars. You switch to 2nd hotbar by pressing SHIFT.
 
