@@ -1,8 +1,6 @@
 | ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
 | - | - |
 
-![](https://i.ibb.co/L5JMBMp/backpack.png)
-
 Backpacks are one of the most useful items you could craft. They allow you to carry more stuff, but also come with very handy convenience upgrades:
 
 * **Size upgrades**, increase the size of the backpack
@@ -12,3 +10,5 @@ Backpacks are one of the most useful items you could craft. They allow you to ca
 If you want to stop the auto pickup feature, you have to hold the backpack in your main hand.
 
 The backpack upgrades are crafted in the Blacksmithing station and require blacksmithing profession levels.
+
+![](https://i.ibb.co/L5JMBMp/backpack.png)
