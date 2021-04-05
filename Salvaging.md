@@ -12,3 +12,4 @@ Higher level gear give essence of higher tier.
 **Notes:**
 * only gear with Age of Exile stats can be salvaged
 * if you are low on favor, gear will drop as "unsalvagable"
+* if you're using auto compatibility config, many trashy gear like stone swords will be unsalvagable by default. Yes I know you'd want to make a bonsai farm to get infinite salvaging loot :)
