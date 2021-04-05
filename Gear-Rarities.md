@@ -4,6 +4,7 @@
 | ![](https://i.ibb.co/RTJVTC1/json1600.png) | [This feature is a datapack.](https://github.com/RobertSkalko/Age-of-Exile/wiki/Datapack-Features) |
 
 Gear that drops always has a certain rarity, the rarity determines how strong an item can be.
+The stronger the rarity, the rarer it is.
 
 Normal rarities:
 
