@@ -1,6 +1,6 @@
 | ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
 | - | - |
-| ![](https://i.ibb.co/RTJVTC1/json1600.png) | This feature is a datapack. |
+| ![](https://i.ibb.co/RTJVTC1/json1600.png) | [This feature is a datapack.](https://github.com/RobertSkalko/Age-of-Exile/wiki/Datapack-Features) |
 
 ![](https://i.ibb.co/RNWVMjj/talents.png)
 
