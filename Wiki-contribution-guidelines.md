@@ -12,10 +12,8 @@ It would be nice if each page had a "this feature exists since x version of the 
 
 Also, use these tables at top of page to make sure people know if the wiki is outdated or not. 
 
+| ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
+| - | - |
 | ![](https://i.ibb.co/RTJVTC1/json1600.png) | This feature is a datapack. |
-| ------------- | ------------- |
-
-| ![](https://i.ibb.co/fM8JXF0/book.png) | Wiki updated for Mod Version. | 1.8.0 |
-| ------------- | ------------- | ------------- |
 
 
