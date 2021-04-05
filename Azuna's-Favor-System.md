@@ -1,3 +1,7 @@
+| ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
+| - | - |
+| ![](https://i.ibb.co/RTJVTC1/json1600.png) | This feature is a datapack. |
+
 Favor is like a resource. As long as you are favored by azuna, you can gain good loot and level up.
 
 Without favor, many penalties apply. You can see your current status ingame via main hub [H] or character screen
