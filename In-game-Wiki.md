@@ -1,3 +1,6 @@
+| ![](https://i.ibb.co/fM8JXF0/book.png) | Mod Version: 1.8.0 |
+| - | - |
+
 ![](https://i.ibb.co/JK5nbTH/ingame-wiki.png)
 
 The in-game wiki is a very useful tool that all players should familiarize themselves with!
