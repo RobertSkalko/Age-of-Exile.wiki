@@ -8,3 +8,5 @@ Backpacks are one of the most useful items you could craft. They allow you to ca
 * **Auto salvage**, automatically salvages low rarity items that you most likely find useless
 
 If you want to stop the auto pickup feature, you have to hold the backpack in your main hand.
+
+The backpack upgrades are crafted in the Blacksmithing station and require blacksmithing profession levels.
