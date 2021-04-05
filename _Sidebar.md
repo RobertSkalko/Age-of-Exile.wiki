@@ -15,3 +15,5 @@
 ### 4. Useful Items
   * [[Backpacks and Upgrades|Backpacks-and-Upgrades]]
   * [[Teleport Scrolls|Teleport-Scrolls]]
+  * [[Protective Tablets|Protective-Tablets]]
+
