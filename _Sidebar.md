@@ -13,6 +13,7 @@
   * [[Azuna's Favor System|Azuna's-Favor-System]]
   * [[Talent Tree|Talent-Tree]]
   * [[In-game Wiki|In-game-Wiki]]
+  * [[Gear Rarities|Gear-Rarities]]
 ### 4. Useful Items
   * [[Backpacks and Upgrades|Backpacks-and-Upgrades]]
   * [[Teleport Scrolls|Teleport-Scrolls]]
