@@ -7,7 +7,7 @@ Which weapons you use depends on your playstyle, the talents you choose and whic
 | Icon | Name | Attack Speed | Area | Stat Requirement|
 | - | - | - | - | - |
 |  | Sword | Normal Speed | AOE | DEX/STR |
-|  | Axe | Slow Speed | Single target | STR |
+|  | Axe | Fast Speed | Single target | STR |
 |  | Bow | Normal Speed | Single target | DEX |
 |  | Crossbow | Normal Speed | Single target/AOE | DEX |
 |  | Skythe | Slow Speed | AOE | INT/DEX |
