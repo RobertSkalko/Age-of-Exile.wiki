@@ -11,3 +11,4 @@ Which weapons you use depends on your playstyle, the talents you choose and whic
 |  | Bow | Normal Speed | Single target | DEX |
 |  | Crossbow | Normal Speed | Single target/AOE | DEX |
 |  | Skythe | Slow Speed | AOE | INT/DEX |
+|  | Mace | Slow Speed | AOE | VIT/STR |
