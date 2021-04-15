@@ -6,9 +6,12 @@ Which weapons you use depends on your playstyle, the talents you choose and whic
 
 | Icon | Name | Attack Speed | Area | Stat Requirement|
 | - | - | - | - | - |
-|  | Sword | Normal Speed | AOE | DEX |
+|  | Sword | Normal Speed | AOE | DEX/STR |
 |  | Axe | Slow Speed | Single target | STR |
 |  | Bow | Normal Speed | Single target | DEX |
 |  | Crossbow | Normal Speed | Single target/AOE | DEX |
 |  | Skythe | Slow Speed | AOE | INT/DEX |
 |  | Mace | Slow Speed | AOE | VIT/STR |
+|  | Dagger | Fast Speed | Single Target | DEX/AGI |
+|  | Staff | Normal Speed | Single Target | INT |
+|  | Scepter | Normal Speed | Single Target | INT/WIS |
