@@ -17,3 +17,4 @@ Which weapons you use depends on your playstyle, the talents you choose and whic
 |  | Scepter | Normal Speed | Single Target | INT/WIS |
 |  | Hammer | Very Slow Speed | AOE | VIT/STR |
 |  | Spear | Slow Speed | AOE | STR |
+|  | Claw | Fast Speed | Single Target | AGI/STR |
