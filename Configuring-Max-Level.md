@@ -17,3 +17,5 @@ If you don't want items to have 100000 health at level 1000 then you might want 
 
 4) Test ingame by using /age_of_exile set level  and giving yourself some basic gear and see if you can fight those super high level 5000 mobs or they one shot you. If they one shot you then that means you will need to tweak things better.
 
+Tip: you might be fine with just lowering the experience gained if you just wanted to make leveling slower. That's done in configs.
+
