@@ -11,6 +11,8 @@ It takes place in a different dimension which abides by different rules:
 
 ### 3) Mobs only spawn during inital dungeon generation
 
+### 4) Mobs are immune to all non player damage sources
+
 These rules make sure most easy ways of beating mobs are out of the question:
 * No attacking mobs from your 2 block pillar 
 * No digging a hole to escape or attack from safe place
