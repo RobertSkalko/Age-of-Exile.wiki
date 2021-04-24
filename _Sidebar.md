@@ -21,3 +21,4 @@
   * [[Protective Tablets|Protective-Tablets]]
 ### 5. Endgame Dungeon Delving
   * [[Dungeon Rules|Dungeon-Delving-Rules]]
+  * [[Dungeon Rewards|Dungeon-Rewards]]
