@@ -7,3 +7,5 @@ An icon like this:
 Means the wiki page was updated at the point of that mod version, for that mod version.
 
 This means if you're playing version 1.9 and the wiki page says v1.8, it's possible the information is outdated. 
+
+If it says WIP or unreleased, it means i'm currently creating the update and it's not playable yet.
