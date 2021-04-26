@@ -15,8 +15,11 @@ It takes place in a different dimension which abides by different rules:
 
 ### 5) Usage of some items like ender pearls is prohibited
 
+### 6) Mobs regenerate health!
+
 These rules make sure most easy ways of beating mobs are out of the question:
 * No attacking mobs from your 2 block pillar 
 * No digging a hole to escape or attack from safe place
 * No waiting for mobs to spawn so you can farm them
 * Each dungeon has a finite amount of mobs
+* Mob health regenerating means you will need a certain amount of DPS to beat the dungeon
