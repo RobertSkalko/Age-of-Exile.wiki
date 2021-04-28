@@ -1,4 +1,4 @@
-| ![](https://i.ibb.co/fM8JXF0/book.png) | [Mod Version: 1.8.0](https://github.com/RobertSkalko/Age-of-Exile/wiki/Mod-Version-Wiki-Icon)|
+| ![](https://i.ibb.co/fM8JXF0/book.png) | [Mod Version: 2.0.0](https://github.com/RobertSkalko/Age-of-Exile/wiki/Mod-Version-Wiki-Icon)|
 | - | - |
 | ![](https://i.ibb.co/RTJVTC1/json1600.png) | [This feature is a datapack.](https://github.com/RobertSkalko/Age-of-Exile/wiki/Datapack-Features) |
 
