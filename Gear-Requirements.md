@@ -5,7 +5,7 @@
 All gears have some requirement to wear them, if you don't meet it, equipping it will instantly de-equip the gear.
 
 First, we have the **Level Requirements**. 
-Every item requires something I will call **Combat Level** or **Age of Exile Level**, to differentiate it from vanilla enchanting levels.
+Every item requires something I will call **Combat Level** or **Age of Exile Level** to differentiate it from vanilla enchanting levels.
 
 Secondly, there's **Stat requirements**.
 Items will require different core stats to be equipped, in general:
