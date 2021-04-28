@@ -6,7 +6,10 @@
   * [[What's the mod about?|What's-the-mod-about]]
   * [[Starter Guide|Starter-Guide]]
   * [[Leveling Guide|Leveling-Guide]]
-### 3. Mod Mechanics
+### 3. All About Gear
+  * [[Introduction to Gear|Introduction-to-Gear]]
+  * [[Gear Requirements|Gear-Requirements]]
+### 4. Mod Mechanics
   * [[Professions|Professions]]
   * [[Spells|Spells]]
   * [[Gear-Stations|Gear-Stations]]
@@ -15,11 +18,11 @@
   * [[In-game Wiki|In-game-Wiki]]
   * [[Gear Rarities|Gear-Rarities]]
   * [[Weapon Types|Weapon-Types]]
-### 4. Useful Items
+### 5. Useful Items
   * [[Backpacks and Upgrades|Backpacks-and-Upgrades]]
   * [[Teleport Scrolls|Teleport-Scrolls]]
   * [[Protective Tablets|Protective-Tablets]]
-### 5. Endgame Dungeon Delving
+### 6. Endgame Dungeon Delving
   * [[Dungeon Rules|Dungeon-Delving-Rules]]
   * [[Dungeon Rewards|Dungeon-Rewards]]
   * [[Aggro System|Aggro-System]]
