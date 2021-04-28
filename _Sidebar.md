@@ -9,6 +9,8 @@
 ### 3. All About Gear
   * [[Introduction to Gear|Introduction-to-Gear]]
   * [[Gear Requirements|Gear-Requirements]]
+  * [[Gear Rarities|Gear-Rarities]]
+  * [[Weapon Types|Weapon-Types]]
 ### 4. Mod Mechanics
   * [[Professions|Professions]]
   * [[Spells|Spells]]
@@ -16,8 +18,6 @@
   * [[Azuna's Favor System|Azuna's-Favor-System]]
   * [[Talent Tree|Talent-Tree]]
   * [[In-game Wiki|In-game-Wiki]]
-  * [[Gear Rarities|Gear-Rarities]]
-  * [[Weapon Types|Weapon-Types]]
 ### 5. Useful Items
   * [[Backpacks and Upgrades|Backpacks-and-Upgrades]]
   * [[Teleport Scrolls|Teleport-Scrolls]]
