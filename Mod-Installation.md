@@ -7,3 +7,5 @@ Do you want to make your own modpack? > Create modpack, search for "age of exile
 Now also install "Roughly enough items" if you're making your own modpack, because you'll need it to see recipes.
 
 If you're playing a modpack you found, go to their discord and ask for help and advice there. 
+
+If you are installing the mod manually: https://github.com/RobertSkalko/Age-of-Exile/wiki/Manual-Mod-Installation
