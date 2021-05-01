@@ -16,6 +16,7 @@ Click on newest Release file
 
 ### Step 4
 
+Download the mod file first. After that:
 Scroll down the page, click on each dependency. Download and install them all.
 
 ![](https://i.ibb.co/8BBMh36/3.png)
