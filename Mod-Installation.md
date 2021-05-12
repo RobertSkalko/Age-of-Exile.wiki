@@ -1,4 +1,4 @@
-Use curseforge launcher or GDlauncher.
+It is recommended to use curseforge launcher or GDlauncher.
 
 Do you want to play RIGHT NOW? > Search modpacks, type "craft to exile" or "adventure pack" (current popular packs), install that and play. DONE!
 
