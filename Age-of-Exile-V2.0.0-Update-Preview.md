@@ -1,6 +1,6 @@
 Welcome to Age of Exile v2.0.0 update preview!
 
-This update has been in the works for more than half a year, and I was even helped by Sattes, Panbanan and Mahj because it was honestly too much for a single person. There's a LOT of content added and systems overhauled to make the mod much better than before. Here I will outline just the big additions, you can see the small additions on the bottom.
+This update has been in the works for more than half a year, and I was even helped by Sattes, Panbanan and Mahj because it was honestly too much for a single person. There's a LOT of content added and systems overhauled to make the mod much better than before. Here I will outline just the big additions. 
 
 ### Talent Tree
 
@@ -60,4 +60,9 @@ All along people have been asking me for stuff like Potions or craftable Buffs. 
 
 
 ### Other:
-* 
+
+* Added teams command /age_of_exile teams
+* Improved various guis
+* Overauled item tooltips
+* Loadouts, switch your talents, stat points, spells and gear in a flash to be ready for whatever role you're needed for in dungeons!
+
