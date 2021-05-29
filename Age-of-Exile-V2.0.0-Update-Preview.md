@@ -32,7 +32,7 @@ Oh, I forgot to mention, there's also an aggro system for the dungeons! Yes just
 
 ![](https://i.ibb.co/NNh82VG/gloves.png)
 
-Satte has been working overtime to transform every weapon into 3D, yes EVERY! There's some new weapon types like: Glove weapons, Scepters, Scythes, Spears, Hammers and more. Every Unique will have a unique 3D model too, so stay tuned!
+Sattes has been working overtime to transform every weapon into 3D, yes EVERY! There's some new weapon types like: Glove weapons, Scepters, Scythes, Spears, Hammers and more. Every Unique will have a unique 3D model too, so stay tuned!
 
 ### Professions
 
