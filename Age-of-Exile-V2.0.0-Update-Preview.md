@@ -2,6 +2,8 @@ Welcome to Age of Exile v2.0.0 update preview!
 
 This update has been in the works for more than half a year, and I was even helped by Sattes, Panbanan and Mahj because it was honestly too much for a single person. There's a LOT of content added and systems overhauled to make the mod much better than before. Here I will outline just the big additions. 
 
+You can download the beta build here: [LINK](https://www.curseforge.com/minecraft/mc-mods/age-of-exile/files)
+
 ### Talent Tree
 
 ![](https://i.ibb.co/cFGC6d3/talenttree.png)
