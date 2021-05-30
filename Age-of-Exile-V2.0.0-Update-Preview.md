@@ -66,3 +66,10 @@ All along people have been asking me for stuff like Potions or craftable Buffs. 
 * Overauled item tooltips
 * Loadouts, switch your talents, stat points, spells and gear in a flash to be ready for whatever role you're needed for in dungeons!
 
+### Here's what the roadmap till release build will look like:
+* Major talents will be given icons
+* Inscribing scrolls will be reworked into stackable non nbt items
+* Spells will be polished and given better particles
+* Effects will be given icons
+* Spells will be given better tooltips
+* Bugfixes, lots of them!
