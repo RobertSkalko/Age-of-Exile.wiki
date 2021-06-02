@@ -16,7 +16,7 @@ The talent tree is back, gui was overhauled and there's hundreds of perks to cho
 
 ![](https://i.ibb.co/vYXSWsq/staff.png)
 
-For the first time since mod was created, we finally have true endgame! Use the Map Device to delve into the Dungeon dimension, going through incresingly harder difficulty tiers to obtain more loot and exlusive rewards! The dungeons come in 3 variants: Solo, Duo, Party. Yes, it's not just endgame, it's also team based endgame with tanks, healers, damage dealers and supports. The mod is now headed more into the MMORPG territory with Party based dungeons. 
+For the first time since mod was created, we finally have true endgame thanks to panbanan the jigsaw master! Use the Map Device to delve into the Dungeon dimension, going through incresingly harder difficulty tiers to obtain more loot and exlusive rewards! The dungeons come in 3 variants: Solo, Duo, Party. Yes, it's not just endgame, it's also team based endgame with tanks, healers, damage dealers and supports. The mod is now headed more into the MMORPG territory with Party based dungeons. 
 
 ### Skill Gems
 
