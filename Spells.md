@@ -31,4 +31,5 @@ Spells require certain stats to use, so the spells you use will depend on what s
 
 There are also support gems, they increase mana cost usually and increase the power of the spell they support in some way, like extra damage, crit chance etc.
 
+You can see a list of all spells [here](https://github.com/RobertSkalko/Age-of-Exile/wiki/Spell-List).
 
