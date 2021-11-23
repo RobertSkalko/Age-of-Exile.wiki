@@ -12,7 +12,7 @@ As you have multiple dungeons with different possible unique drops to choose fro
 
 ### 2) Fabled Gears
 
-Fabled is a step above unique grade, and these items are much rarer and only drop in higher tier dungeons. They are usually named after gods, holy domains or legends.
+Fabled is a step above unique grade, and these items are much rarer and only drop in higher tier dungeons. They are usually named after gods, holy domains, or legends.
 
 
 ### 3) Guaranteed Drops
